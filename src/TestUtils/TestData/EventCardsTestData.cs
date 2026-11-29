@@ -44,7 +44,14 @@ namespace ThunderbirdsBoardGameEngine.ReferenceData.Testing.TestData
                 displayName: "The Hood's Hypnotic Eyes",
                 effectDescription: "Until the end of the next turn, all players must discard a Technology token to move a Thunderbird.");
 
-            return new FakeEventCardDefinitionCatalog(theHoodInterferes, attackOfTheZombites, usnSentinelMissileStrike, rocketMalfunction, icelandicVolcanoEruption, explosionOnTracyIsland);
+            return new FakeEventCardDefinitionCatalog(
+                theHoodInterferes,
+                attackOfTheZombites,
+                usnSentinelMissileStrike,
+                rocketMalfunction,
+                icelandicVolcanoEruption,
+                explosionOnTracyIsland,
+                theHoodsHypnoticEyes);
         }
     }
 }
