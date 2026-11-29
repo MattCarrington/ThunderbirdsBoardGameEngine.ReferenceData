@@ -39,6 +39,11 @@ namespace ThunderbirdsBoardGameEngine.ReferenceData.Testing.TestData
                 displayName: "Explosion on Tracy Island",
                 effectDescription: "Put 1 pod vehicle from Tracy Island (if there is one available) back on to Brains' Notebook.");
 
+            var theHoodsHypnoticEyes = new ReferenceEventCardDefinition(
+                code: KnownEventCardCodes.TheHoodsHypnoticEyes,
+                displayName: "The Hood's Hypnotic Eyes",
+                effectDescription: "Until the end of the next turn, all players must discard a Technology token to move a Thunderbird.");
+
             return new FakeEventCardDefinitionCatalog(theHoodInterferes, attackOfTheZombites, usnSentinelMissileStrike, rocketMalfunction, icelandicVolcanoEruption, explosionOnTracyIsland);
         }
     }

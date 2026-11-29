@@ -13,5 +13,7 @@ namespace ThunderbirdsBoardGameEngine.ReferenceData.Core.KnownIdentities
         public static readonly CardCode IcelandicVolcanoEruption = new("icelandic-volcano-eruption");
 
         public static readonly CardCode TheHoodInterferes = new("the-hood-interferes");
+
+        public static readonly CardCode TheHoodsHypnoticEyes = new("the-hood-s-hypnotic-eyes");
     }
 }
