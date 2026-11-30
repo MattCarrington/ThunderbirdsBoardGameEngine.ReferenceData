@@ -42,9 +42,16 @@ namespace ThunderbirdsBoardGameEngine.ReferenceData.Testing.TestData
             var theHoodsHypnoticEyes = new ReferenceEventCardDefinition(
                 code: KnownEventCardCodes.TheHoodsHypnoticEyes,
                 displayName: "The Hood's Hypnotic Eyes",
-                effectDescription: "Until the end of the next turn, all players must discard a Technology token to move a Thunderbird.");
+                effectDescription: "Players cannot use the special abilities on their character cards until a player in Asia discards a Determination token.");
 
-            return new FakeEventCardDefinitionCatalog(theHoodInterferes, attackOfTheZombites, usnSentinelMissileStrike, rocketMalfunction, icelandicVolcanoEruption, explosionOnTracyIsland);
+            return new FakeEventCardDefinitionCatalog(
+                theHoodInterferes,
+                attackOfTheZombites,
+                usnSentinelMissileStrike,
+                rocketMalfunction,
+                icelandicVolcanoEruption,
+                explosionOnTracyIsland,
+                theHoodsHypnoticEyes);
         }
     }
 }
