@@ -56,6 +56,7 @@ The following catalogs are publicly exposed to consumers:
 - `ILocationDefinitionCatalog`
 - `IDisasterBonusKeyDefinitionCatalog`
 - `IThunderbirdDefinitionCatalog`
+- `IPodVehicleDefinitionCatalog`
 - `IMapEdgeDefinitionCatalog`
 - `IFabCardDefinitionCatalog`
 - `IEventCardDefinitionCatalog`

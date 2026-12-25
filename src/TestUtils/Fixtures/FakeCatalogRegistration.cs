@@ -11,6 +11,7 @@ namespace ThunderbirdsBoardGameEngine.ReferenceData.Testing.Fixtures
             var locations = LocationsTestData.CreateLocations();
             var characters = CharactersTestData.CreateCharacterCatalog();
             var thunderbirds = ThunderbirdsTestData.CreateThunderbirds();
+            var podVehicles = PodVehicleTestData.CreatePodVehicleCatalog();
             var disasters = DisasterCardsTestData.CreateDisasterCatalog();
             var edges = EdgesTestData.CreateEdges();
             var fabCards = FabCardsTestData.CreateFabCardsCatalog();
@@ -19,6 +20,7 @@ namespace ThunderbirdsBoardGameEngine.ReferenceData.Testing.Fixtures
             services.AddSingleton<ILocationDefinitionCatalog>(locations);
             services.AddSingleton<ICharacterDefinitionCatalog>(characters);
             services.AddSingleton<IThunderbirdDefinitionCatalog>(thunderbirds);
+            services.AddSingleton<IPodVehicleDefinitionCatalog>(podVehicles);
             services.AddSingleton<IDisasterDefinitionCatalog>(disasters);
             services.AddSingleton<IMapEdgeDefinitionCatalog>(edges);
             services.AddSingleton<IFabCardDefinitionCatalog>(fabCards);
