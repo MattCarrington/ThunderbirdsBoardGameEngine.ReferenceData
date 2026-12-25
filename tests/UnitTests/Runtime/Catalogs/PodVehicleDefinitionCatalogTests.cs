@@ -51,7 +51,7 @@ namespace ThunderbirdsBoardGameEngine.ReferenceData.Runtime.UnitTests.Catalogs
         }
 
         [Fact]
-        public void GetAll_WhenCalled_ReturnsAllThunderbirds()
+        public void GetAll_WhenCalled_ReturnsAllPodVehicles()
         {
             // Arrange
             var catalog = CreateCatalog();
