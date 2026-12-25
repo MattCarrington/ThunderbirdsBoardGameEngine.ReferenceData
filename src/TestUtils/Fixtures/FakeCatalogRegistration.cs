@@ -11,7 +11,7 @@ namespace ThunderbirdsBoardGameEngine.ReferenceData.Testing.Fixtures
             var locations = LocationsTestData.CreateLocations();
             var characters = CharactersTestData.CreateCharacterCatalog();
             var thunderbirds = ThunderbirdsTestData.CreateThunderbirds();
-            var podVehicles = PodVehicleData.CreatePodVehicleCatalog();
+            var podVehicles = PodVehicleTestData.CreatePodVehicleCatalog();
             var disasters = DisasterCardsTestData.CreateDisasterCatalog();
             var edges = EdgesTestData.CreateEdges();
             var fabCards = FabCardsTestData.CreateFabCardsCatalog();

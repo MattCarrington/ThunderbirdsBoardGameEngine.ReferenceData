@@ -5,7 +5,7 @@ using ThunderbirdsBoardGameEngine.ReferenceData.Testing.Fakes;
 
 namespace ThunderbirdsBoardGameEngine.ReferenceData.Testing.TestData
 {
-    public class PodVehicleData
+    public class PodVehicleTestData
     {
         public static FakePodVehicleDefinitionCatalog CreatePodVehicleCatalog()
         {
